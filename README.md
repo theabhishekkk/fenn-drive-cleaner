@@ -28,6 +28,15 @@ Deletion is permanent. Nothing goes to the Recycle Bin.
 - Links and junctions: they are never followed.
 - `node_modules` and Python virtual environments.
 
+## Tests
+
+The safety rules are tested on dummy folders (Windows only):
+
+```powershell
+pip install pytest
+python -m pytest
+```
+
 ## Privacy
 
 It makes no network requests and collects nothing. Its one setting is saved in `FENN_DATA_DIR`.
