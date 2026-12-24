@@ -1,0 +1,11 @@
+# One-click cleaner for C: and D:. Only removes files that apps rebuild.
+id = "drive-cleaner"
+name = "Drive Cleaner"
+icon = "broom"
+size = "wide"
+mode = "live"
+run = ["python", "main.py"]
+page_size = [560, 330]
+description = "Clean C: or D: in one click. Only removes old temp files and caches that apps rebuild, never your documents."
+author = "theabhishekkk"
+version = "1.0.0"
